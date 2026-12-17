@@ -115,6 +115,7 @@
 
 <h1 id='for-those-who-want-to-start-a-small-project-but-cant-find-the-ideas'>针对那些想开始一个小的项目但是无从下手的人</h1>
 
+   * [DSH Explore](https://dshapp.ai/?lang=zh) : 免登录试玩互动网页，从画山脊、弹玻璃琴等小交互里找练手项目。
    * [freeCodeCamp | React project ideas](https://medium.freecodecamp.org/every-time-you-build-a-to-do-list-app-a-puppy-dies-505b54637a5d?gi=c786640fbd11) :学习react的27个有趣的想法
    * [martyr2s-mega-project-ideas-list](http://www.dreamincode.net/forums/topic/78802-martyr2s-mega-project-ideas-list/) : 包含125个项目，从初级到中级
    * [karan/Projects](https://github.com/karan/Projects) : 针对新手的小项目的汇总
